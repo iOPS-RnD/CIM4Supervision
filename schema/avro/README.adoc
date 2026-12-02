@@ -1,0 +1,13 @@
+= Schemas
+
+This folder holds Avro schemas for exchanging data that conforms to a profile.
+
+[cols="1,3"]
+|===
+|PROF role |role:schema
+|Master format |Avro schema
+|Generated formats |none
+|File names |<Profile>-AP-Schema.avsc
+|===
+
+See link:../../docs/SerialisationAndDistribution.adoc[Serialisation and distribution] for the master and generated formats, and link:../../docs/ApplicationProfileNaming.adoc[Application profile naming] for the file names.

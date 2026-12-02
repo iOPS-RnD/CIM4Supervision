@@ -1,0 +1,12 @@
+CIM4Supervision
+Copyright 2026 Statnett
+
+This repository builds on the ENTSO-E Network Code Profile vocabulary
+(https://github.com/entsoe/NC-AP), licensed under the Apache License 2.0.
+Its NOTICE file reads:
+
+Apache ENTSO-E Application Profiles Library
+
+Copyright 2025 The Apache Software Foundation.
+
+Portions of this software/artifacts were developed at ENTSO-E (https://www.entsoe.eu/).
