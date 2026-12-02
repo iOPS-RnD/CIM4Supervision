@@ -72,7 +72,7 @@ The details of the IEC step follow IEC's own rules. They will be described more 
 
 ## Contributing
 
-Issues and pull requests are welcome. Task titles follow the [task naming](https://github.com/iOPS-RnD/.github/blob/main/profile/README.md#task-naming) of the organisation.
+Issues and pull requests are welcome. Each issue is followed up by the maintainers.
 
 By contributing, you agree that your contribution is licensed under Apache-2.0 and may be submitted, as part of this work, to ENTSO-E, UCA and IEC for standardisation.
 
